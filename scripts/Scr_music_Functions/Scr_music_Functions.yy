@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Scr_music_Functions",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Scr_music_Functions",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Music.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
