@@ -53,7 +53,6 @@
     {"id":{"name":"Sng_Game_Over","path":"sounds/Sng_Game_Over/Sng_Game_Over.yy",},},
     {"id":{"name":"Sng_Once_Upon_A_Curious_Time","path":"sounds/Sng_Once_Upon_A_Curious_Time/Sng_Once_Upon_A_Curious_Time.yy",},},
     {"id":{"name":"Sng_Start_Menu","path":"sounds/Sng_Start_Menu/Sng_Start_Menu.yy",},},
-    {"id":{"name":"Bcg_Rm_Flowey_Door","path":"sprites/Bcg_Rm_Flowey_Door/Bcg_Rm_Flowey_Door.yy",},},
     {"id":{"name":"Bcg_Room_start","path":"sprites/Bcg_Room_start/Bcg_Room_start.yy",},},
     {"id":{"name":"Scg_Rm_flowey","path":"sprites/Scg_Rm_flowey/Scg_Rm_flowey.yy",},},
     {"id":{"name":"spr_main_font","path":"sprites/spr_main_font/spr_main_font.yy",},},
