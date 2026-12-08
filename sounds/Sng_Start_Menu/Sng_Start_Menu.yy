@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Sng_Start_Menu",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":3,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":201.41132,
+  "exportDir":"",
+  "name":"Sng_Start_Menu",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":48000,
+  "soundFile":"Sng_Start_Menu.ogg",
+  "volume":1.0,
+}
