@@ -42,7 +42,7 @@ switch(pos) {
 	break;
 	
 	// Luminosité
-	case 1:
+	case 1: 
 	
 	break;
 	

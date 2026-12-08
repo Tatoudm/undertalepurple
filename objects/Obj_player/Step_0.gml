@@ -55,7 +55,7 @@ if xspd == 0
 
 
 // Collisions horizontales
-if place_meeting(x + xspd, y, Obj_wall)
+if place_meeting(x + xspd, y, Obj_solid)
 {
     xspd = 0;
 }
@@ -64,7 +64,7 @@ x += xspd;
 
 
 // Collisions verticales
-if place_meeting(x, y + yspd, Obj_wall)
+if place_meeting(x, y + yspd, Obj_solid)
 {
     yspd = 0;
 }
@@ -98,3 +98,40 @@ else
     }
 }
 
+
+
+interact_key = keyboard_check_pressed(vk_enter);
+
+if interact_key
+
+{
+
+
+var npc = instance_place(x, y -8, Obj_npc)
+{
+	if npc != noone && face == UP
+	
+	{
+	show_message(npc.dialogue)
+	}
+}
+
+instance_place(x, y +8, Obj_npc) 
+{
+if npc !=  noone && face == DOWN
+show_message(npc.dialogue)
+}
+
+instance_place(x + 8, y, Obj_npc)
+{
+if npc != noone && face == RIGHT
+show_message(npc.dialogue)
+}
+
+instance_place(x - 8, y, Obj_npc)
+{
+	if npc != noone  && face == LEFT
+show_message(npc.dialogue)
+}
+
+}
