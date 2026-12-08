@@ -11,6 +11,11 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Background","folderPath":"folders/Background.yy","name":"Background","resourceType":"GMFolder","resourceVersion":"2.0",},
+<<<<<<< HEAD
+=======
+    {"$GMFolder":"","%Name":"Combat systeme","folderPath":"folders/Combat systeme.yy","name":"Combat systeme","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"gameover","folderPath":"folders/gameover.yy","name":"gameover","resourceType":"GMFolder","resourceVersion":"2.0",},
+>>>>>>> b6465c0ea058f6d4324d5aec2b64293b8e5b92fd
     {"$GMFolder":"","%Name":"Introduction","folderPath":"folders/Introduction.yy","name":"Introduction","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Menu System","folderPath":"folders/Menu System.yy","name":"Menu System","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Music","folderPath":"folders/Music.yy","name":"Music","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -39,10 +44,18 @@
     {"id":{"name":"Obj_wall","path":"objects/Obj_wall/Obj_wall.yy",},},
     {"id":{"name":"Obj_warp_block","path":"objects/Obj_warp_block/Obj_warp_block.yy",},},
     {"id":{"name":"Obj_warp","path":"objects/Obj_warp/Obj_warp.yy",},},
+<<<<<<< HEAD
     {"id":{"name":"Rm_flowey","path":"rooms/Rm_flowey/Rm_flowey.yy",},},
     {"id":{"name":"Rm_Init","path":"rooms/Rm_Init/Rm_Init.yy",},},
     {"id":{"name":"rm_intro","path":"rooms/rm_intro/rm_intro.yy",},},
     {"id":{"name":"Rm_ruins_stairs","path":"rooms/Rm_ruins_stairs/Rm_ruins_stairs.yy",},},
+=======
+    {"id":{"name":"Gameover","path":"rooms/Gameover/Gameover.yy",},},
+    {"id":{"name":"Rm_Fight","path":"rooms/Rm_Fight/Rm_Fight.yy",},},
+    {"id":{"name":"Rm_flowey","path":"rooms/Rm_flowey/Rm_flowey.yy",},},
+    {"id":{"name":"Rm_Init","path":"rooms/Rm_Init/Rm_Init.yy",},},
+    {"id":{"name":"rm_intro","path":"rooms/rm_intro/rm_intro.yy",},},
+>>>>>>> b6465c0ea058f6d4324d5aec2b64293b8e5b92fd
     {"id":{"name":"Rm_start_menu","path":"rooms/Rm_start_menu/Rm_start_menu.yy",},},
     {"id":{"name":"Rm_starting_fall","path":"rooms/Rm_starting_fall/Rm_starting_fall.yy",},},
     {"id":{"name":"Rm_story_intro","path":"rooms/Rm_story_intro/Rm_story_intro.yy",},},
@@ -53,8 +66,13 @@
     {"id":{"name":"Sng_Game_Over","path":"sounds/Sng_Game_Over/Sng_Game_Over.yy",},},
     {"id":{"name":"Sng_Once_Upon_A_Curious_Time","path":"sounds/Sng_Once_Upon_A_Curious_Time/Sng_Once_Upon_A_Curious_Time.yy",},},
     {"id":{"name":"Sng_Start_Menu","path":"sounds/Sng_Start_Menu/Sng_Start_Menu.yy",},},
+<<<<<<< HEAD
     {"id":{"name":"Bcg_Rm_Flowey_Door","path":"sprites/Bcg_Rm_Flowey_Door/Bcg_Rm_Flowey_Door.yy",},},
     {"id":{"name":"Bcg_Room_start","path":"sprites/Bcg_Room_start/Bcg_Room_start.yy",},},
+=======
+    {"id":{"name":"Bcg_Room_start","path":"sprites/Bcg_Room_start/Bcg_Room_start.yy",},},
+    {"id":{"name":"gameoversprit","path":"sprites/gameoversprit/gameoversprit.yy",},},
+>>>>>>> b6465c0ea058f6d4324d5aec2b64293b8e5b92fd
     {"id":{"name":"Scg_Rm_flowey","path":"sprites/Scg_Rm_flowey/Scg_Rm_flowey.yy",},},
     {"id":{"name":"spr_main_font","path":"sprites/spr_main_font/spr_main_font.yy",},},
     {"id":{"name":"spr_menu","path":"sprites/spr_menu/spr_menu.yy",},},
@@ -93,7 +111,12 @@
     {"roomId":{"name":"Rm_starting_fall","path":"rooms/Rm_starting_fall/Rm_starting_fall.yy",},},
     {"roomId":{"name":"Rm_flowey","path":"rooms/Rm_flowey/Rm_flowey.yy",},},
     {"roomId":{"name":"Rm_test","path":"rooms/Rm_test/Rm_test.yy",},},
+<<<<<<< HEAD
     {"roomId":{"name":"Rm_ruins_stairs","path":"rooms/Rm_ruins_stairs/Rm_ruins_stairs.yy",},},
+=======
+    {"roomId":{"name":"Rm_Fight","path":"rooms/Rm_Fight/Rm_Fight.yy",},},
+    {"roomId":{"name":"Gameover","path":"rooms/Gameover/Gameover.yy",},},
+>>>>>>> b6465c0ea058f6d4324d5aec2b64293b8e5b92fd
   ],
   "templateType":"game",
   "TextureGroups":[

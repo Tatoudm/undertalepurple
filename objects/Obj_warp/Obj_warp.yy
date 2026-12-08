@@ -36,9 +36,13 @@
     "name":"Spr_warp_transition_2",
     "path":"sprites/Spr_warp_transition_2/Spr_warp_transition_2.yy",
   },
+<<<<<<< HEAD
   "spriteMaskId":{
     "name":"Spr_warp_transition_1",
     "path":"sprites/Spr_warp_transition_1/Spr_warp_transition_1.yy",
   },
+=======
+  "spriteMaskId":null,
+>>>>>>> b6465c0ea058f6d4324d5aec2b64293b8e5b92fd
   "visible":true,
 }
