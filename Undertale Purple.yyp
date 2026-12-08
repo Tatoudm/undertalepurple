@@ -57,6 +57,7 @@
     {"id":{"name":"Sng_Once_Upon_A_Curious_Time","path":"sounds/Sng_Once_Upon_A_Curious_Time/Sng_Once_Upon_A_Curious_Time.yy",},},
     {"id":{"name":"Sng_Start_Menu","path":"sounds/Sng_Start_Menu/Sng_Start_Menu.yy",},},
     {"id":{"name":"Bcg_Room_start","path":"sprites/Bcg_Room_start/Bcg_Room_start.yy",},},
+    {"id":{"name":"gameoversprit","path":"sprites/gameoversprit/gameoversprit.yy",},},
     {"id":{"name":"Scg_Rm_flowey","path":"sprites/Scg_Rm_flowey/Scg_Rm_flowey.yy",},},
     {"id":{"name":"spr_main_font","path":"sprites/spr_main_font/spr_main_font.yy",},},
     {"id":{"name":"spr_menu","path":"sprites/spr_menu/spr_menu.yy",},},
