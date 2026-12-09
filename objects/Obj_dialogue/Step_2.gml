@@ -9,6 +9,7 @@ if can_advance && keyboard_check_pressed(vk_enter)
     if text_progress < string_length(dialogue)
     {
         text_progress = string_length(dialogue);
+		  previous_progress = floor(text_progress);
     }
     else
     {

@@ -12,6 +12,7 @@
   "Folders":[
     {"$GMFolder":"","%Name":"Background","folderPath":"folders/Background.yy","name":"Background","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Character_Obj","folderPath":"folders/Character_Obj.yy","name":"Character_Obj","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Character_Snd","folderPath":"folders/Character_Snd.yy","name":"Character_Snd","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Introduction","folderPath":"folders/Introduction.yy","name":"Introduction","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Menu System","folderPath":"folders/Menu System.yy","name":"Menu System","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Music","folderPath":"folders/Music.yy","name":"Music","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -55,6 +56,7 @@
     {"id":{"name":"Rm_test","path":"rooms/Rm_test/Rm_test.yy",},},
     {"id":{"name":"Scr_music_Functions","path":"scripts/Scr_music_Functions/Scr_music_Functions.yy",},},
     {"id":{"name":"Script1","path":"scripts/Script1/Script1.yy",},},
+    {"id":{"name":"Snd_dialogue_flowey","path":"sounds/Snd_dialogue_flowey/Snd_dialogue_flowey.yy",},},
     {"id":{"name":"snd_text_intro","path":"sounds/snd_text_intro/snd_text_intro.yy",},},
     {"id":{"name":"Sng_Game_Over","path":"sounds/Sng_Game_Over/Sng_Game_Over.yy",},},
     {"id":{"name":"Sng_Once_Upon_A_Curious_Time","path":"sounds/Sng_Once_Upon_A_Curious_Time/Sng_Once_Upon_A_Curious_Time.yy",},},
