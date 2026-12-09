@@ -8,8 +8,8 @@
   "name":"Obj_Sans",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Character_Obj",
+    "path":"folders/Character_Obj.yy",
   },
   "parentObjectId":{
     "name":"Obj_npc",

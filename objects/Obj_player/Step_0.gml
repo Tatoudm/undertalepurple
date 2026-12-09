@@ -1,4 +1,4 @@
-if instance_exists(Obj_warp)
+if instance_exists(Obj_warp) || instance_exists(Obj_dialogue)
 {
     xspd = 0;
     yspd = 0;
@@ -102,36 +102,41 @@ else
 
 interact_key = keyboard_check_pressed(vk_enter);
 
-if interact_key
-
+if interact_key && !instance_exists(Obj_dialogue)
 {
+    
+    var npc = instance_place(x, y - 8, Obj_npc);
 
+    if npc != noone && face == UP
+    {
+        var inst = instance_create_depth(x, y, -9999, Obj_dialogue);
+        inst.dialogue = npc.dialogue;
+    }
 
-var npc = instance_place(x, y -8, Obj_npc)
-{
-	if npc != noone && face == UP
-	
-	{
-	show_message(npc.dialogue)
-	}
-}
+   
+    npc = instance_place(x, y + 8, Obj_npc);
 
-instance_place(x, y +8, Obj_npc) 
-{
-if npc !=  noone && face == DOWN
-show_message(npc.dialogue)
-}
+    if npc != noone && face == DOWN
+    {
+        var inst = instance_create_depth(x, y, -9999, Obj_dialogue);
+        inst.dialogue = npc.dialogue;
+    }
 
-instance_place(x + 8, y, Obj_npc)
-{
-if npc != noone && face == RIGHT
-show_message(npc.dialogue)
-}
+  
+    npc = instance_place(x + 8, y, Obj_npc);
 
-instance_place(x - 8, y, Obj_npc)
-{
-	if npc != noone  && face == LEFT
-show_message(npc.dialogue)
-}
+    if npc != noone && face == RIGHT
+    {
+        var inst = instance_create_depth(x, y, -9999, Obj_dialogue);
+        inst.dialogue = npc.dialogue;
+    }
 
+   
+    npc = instance_place(x - 8, y, Obj_npc);
+
+    if npc != noone && face == LEFT
+    {
+        var inst = instance_create_depth(x, y, -9999, Obj_dialogue);
+        inst.dialogue = npc.dialogue;
+    }
 }

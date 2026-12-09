@@ -11,6 +11,7 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Background","folderPath":"folders/Background.yy","name":"Background","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Character_Obj","folderPath":"folders/Character_Obj.yy","name":"Character_Obj","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Introduction","folderPath":"folders/Introduction.yy","name":"Introduction","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Menu System","folderPath":"folders/Menu System.yy","name":"Menu System","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Music","folderPath":"folders/Music.yy","name":"Music","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -30,6 +31,7 @@
   },
   "name":"Undertale Purple",
   "resources":[
+    {"id":{"name":"Obj_dialogue","path":"objects/Obj_dialogue/Obj_dialogue.yy",},},
     {"id":{"name":"Obj_Flowey","path":"objects/Obj_Flowey/Obj_Flowey.yy",},},
     {"id":{"name":"obj_intro","path":"objects/obj_intro/obj_intro.yy",},},
     {"id":{"name":"Obj_music_manager","path":"objects/Obj_music_manager/Obj_music_manager.yy",},},
