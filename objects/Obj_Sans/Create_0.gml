@@ -1,4 +1,9 @@
 event_inherited();
 
-dialogue = "Les enfants comme toi devraient brûler en\nenfer !";
+dialogue = [
+    "Salut !",
+    "Je suis Sans !",
+	"Sans le squelette !",
+];
 
+dialogue_sound = Snd_dialogue_sans;

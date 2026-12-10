@@ -112,6 +112,10 @@ if interact_key && !instance_exists(Obj_dialogue)
         var inst = instance_create_depth(x, y, -9999, Obj_dialogue);
         inst.dialogue = npc.dialogue;
         inst.dialogue_sound = npc.dialogue_sound;
+        inst.portrait = npc.portrait;
+        inst.choices = npc.choices;
+        inst.choices_dialogue = npc.choices_dialogue;
+        inst.choices_portrait = npc.choices_portrait;
     }
 
     // Interaction vers le bas
@@ -122,6 +126,10 @@ if interact_key && !instance_exists(Obj_dialogue)
         var inst = instance_create_depth(x, y, -9999, Obj_dialogue);
         inst.dialogue = npc.dialogue;
         inst.dialogue_sound = npc.dialogue_sound;
+        inst.portrait = npc.portrait;
+        inst.choices = npc.choices;
+        inst.choices_dialogue = npc.choices_dialogue;
+        inst.choices_portrait = npc.choices_portrait;
     }
 
     // Interaction vers la droite
@@ -132,6 +140,10 @@ if interact_key && !instance_exists(Obj_dialogue)
         var inst = instance_create_depth(x, y, -9999, Obj_dialogue);
         inst.dialogue = npc.dialogue;
         inst.dialogue_sound = npc.dialogue_sound;
+        inst.portrait = npc.portrait;
+        inst.choices = npc.choices;
+        inst.choices_dialogue = npc.choices_dialogue;
+        inst.choices_portrait = npc.choices_portrait;
     }
 
     // Interaction vers la gauche
@@ -142,5 +154,13 @@ if interact_key && !instance_exists(Obj_dialogue)
         var inst = instance_create_depth(x, y, -9999, Obj_dialogue);
         inst.dialogue = npc.dialogue;
         inst.dialogue_sound = npc.dialogue_sound;
+        inst.portrait = npc.portrait;
+        inst.choices = npc.choices;
+        inst.choices_dialogue = npc.choices_dialogue;
+        inst.choices_portrait = npc.choices_portrait;
     }
 }
+
+
+
+
