@@ -1,4 +1,4 @@
-if instance_exists(Obj_warp) || instance_exists(Obj_dialogue)
+if instance_exists(Obj_warp) || instance_exists(Obj_dialogue) || instance_exists(Obj_ingame_menu)
 {
     xspd = 0;
     yspd = 0;
@@ -7,7 +7,18 @@ if instance_exists(Obj_warp) || instance_exists(Obj_dialogue)
     exit;
 }
 
+if keyboard_check_pressed(ord("C"))
+&& !instance_exists(Obj_ingame_menu)
+&& !instance_exists(Obj_dialogue)
+{
+    instance_create_depth(x, y, -9999, Obj_ingame_menu);
 
+    xspd = 0;
+    yspd = 0;
+    image_speed = 0;
+
+    exit;
+}
 
 // Récupération des touches
 right_key = keyboard_check(vk_right);
@@ -160,7 +171,6 @@ if interact_key && !instance_exists(Obj_dialogue)
         inst.choices_portrait = npc.choices_portrait;
     }
 }
-
 
 
 

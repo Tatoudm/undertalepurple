@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Scr_player_stats",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Scr_player_stats",
+  "parent":{
+    "name":"Scrips",
+    "path":"folders/Scrips.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

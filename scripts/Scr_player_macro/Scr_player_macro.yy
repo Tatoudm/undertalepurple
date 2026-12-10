@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"Script1",
+  "%Name":"Scr_player_macro",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"Script1",
+  "name":"Scr_player_macro",
   "parent":{
     "name":"Scrips",
     "path":"folders/Scrips.yy",
